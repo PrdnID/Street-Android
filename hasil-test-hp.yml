@@ -1,0 +1,79 @@
+name: Kirim Hasil Test HP
+description: Laporkan hasil game di perangkatmu agar masuk ke daftar di README
+title: "[Test HP] "
+labels: ["hasil-test"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Terima kasih sudah membantu! Hasil kamu akan ditinjau pengembang, lalu otomatis masuk ke tabel di README.
+        Jangan isi data pribadi. Satu formulir untuk satu perangkat.
+  - type: input
+    id: perangkat
+    attributes:
+      label: Perangkat
+      description: Merek dan model HP
+      placeholder: Google Pixel 7a
+    validations:
+      required: true
+  - type: input
+    id: chipset
+    attributes:
+      label: Chipset
+      placeholder: Google Tensor G2
+    validations:
+      required: true
+  - type: input
+    id: ram
+    attributes:
+      label: RAM
+      placeholder: 8 GB
+    validations:
+      required: true
+  - type: input
+    id: android
+    attributes:
+      label: Versi Android
+      placeholder: "14"
+    validations:
+      required: true
+  - type: input
+    id: app
+    attributes:
+      label: Versi Aplikasi
+      description: Versi rilis yang kamu pakai
+      placeholder: v0.1.0
+    validations:
+      required: true
+  - type: input
+    id: setelan
+    attributes:
+      label: Resolusi dan Setelan Grafis
+      placeholder: 1080p / Ultra
+    validations:
+      required: true
+  - type: input
+    id: fps
+    attributes:
+      label: FPS
+      description: Perkiraan rata-rata FPS saat bermain
+      placeholder: "60"
+    validations:
+      required: true
+  - type: dropdown
+    id: status
+    attributes:
+      label: Status
+      options:
+        - "✅ Lancar"
+        - "🟡 Ada kendala"
+        - "❌ Tidak berjalan"
+    validations:
+      required: true
+  - type: textarea
+    id: catatan
+    attributes:
+      label: Catatan
+      description: Opsional. Bug, suhu, baterai, atau hal lain yang perlu diketahui.
+    validations:
+      required: false
